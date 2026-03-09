@@ -1,0 +1,445 @@
+html, body {
+  overflow-x: hidden;
+}
+
+body {
+  padding-top: var(--header-height);
+}
+
+header{
+      display:flex;
+      flex-direction:row;
+      flex-wrap: nowrap;
+      justify-content: space-between;
+      align-items: center;
+      position:fixed;
+      top:0;
+      left:0;
+      width:100%;
+      height:110px;
+      background: white;
+      z-index: 1000;
+      padding: 0;
+      
+    }
+
+    .left-section, .right-section {
+      flex: 0 1 auto;
+      min-width: 0;
+    }
+
+
+    .right-section img {
+      color:#526DFF;
+      max-width: 100%;
+      width: 400px;
+      height: auto;
+      flex-shrink: 1;
+    
+    }
+
+    .nav1 {
+      display:flex;
+      align-items:center;
+      justify-content: space-between;
+      flex-direction:row;
+      /*margin-right:20px;*/
+    }
+    a{
+      text-decoration:none;
+      color:black;
+      font-size:15px
+    }
+    a:hover{
+      text-decoration:underline;
+      transform:scale(1.1);
+      transition: transform 0.2 ease;
+    }
+
+    .right-section {
+      flex: 0 1 auto;
+    }
+
+    .left-section{
+      display: flex;
+      align-items :center;
+      justify-content: center;
+      gap: 10px;
+      flex-direction:row;
+      margin-right:30px;
+      flex-shrink: 0;
+      color:#526DFF;
+      flex: 0 0 auto;
+    }
+
+    .gmail {
+      width: 40px;
+      height: auto;
+    }
+
+    .linkedin {
+      width: 25px;
+      height: auto;
+
+    }
+    
+    /* .left-section img{
+      width:25px;
+      height:auto;
+    }
+*/
+    .left-section a:hover img {
+      transform:scale(1.1);
+      transition: transform 0.2 ease;
+    }
+    
+
+    .left-section {
+      height: 10rem;
+      width: auto;
+    }
+
+    .fa-brands {
+      font-size: 30px;
+      height: 2rem;
+    }
+
+
+    button{
+      padding:15px 24px;
+      border-radius: 2rem;
+      border: none;
+      background-color:#526DFF;
+      cursor: pointer;
+      margin:20px auto;
+      
+      display: block;
+      color:white;
+
+      transition: 
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        background-color 0.25s ease;
+      box-shadow: 0 10px 25px rgba(82, 109, 255, 0.35);
+
+    }
+
+    button:hover, .navbutton:hover {
+      transform: translate(-3px);
+      box-shadow: 0 18px 40px rgba(82, 109, 255, 0.45);
+
+    }
+
+    button:active, .navbutton:hover  {
+      transform: translateY(0);
+      box-shadow: 0 8px 18px rgba(82, 109, 255, 0.35);
+    }
+
+    /*.navbutton {
+      margin-right: 35px;
+
+    }
+      */
+
+    
+
+    .img-1{
+      
+      padding: 0; 
+      height: 70vh;
+      overflow: hidden;
+      width: 100%;
+    }
+
+    .reel{
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      pointer-events: none;
+      
+    }
+
+    .img-1 img:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+      border-radius: 16px;
+      backdrop-filter: blur(8px);
+      padding: 10px;
+    }
+ 
+    .f-section{
+      text-align:center;
+      
+      
+    }
+    .para-1{
+      font-size:20px;
+    }
+
+    /* turn the section into a gradient then where the text is i want that to be glass morph effect overly */
+   .s-section{
+     position: relative;
+     display: flex;
+     justify-content: center;
+    }
+
+ /* .s-section{
+      backdrop-filter: blur(3px);
+      box-shadow: 0 6px 6px rgba(0, 0, 0, 0.2); 
+      transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 2.2);
+  
+      text-align:center;
+      padding: 10px;
+      background: radial-gradient( 175% 170% at left, var(--accent, #526DFF), transparent 100%);
+      
+    }
+*/
+    #s-sectionbackground {
+      padding: 10px;
+      background-image: linear-gradient(135deg, #96a6ff 10%, #526DFF 100%); 
+      
+    }
+
+    .s-sectionh1 {
+      box-sizing: border-box;
+      text-align:center;
+      color: #fff;
+      backdrop-filter: blur(10px);
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 10px;
+      border-right-color: rgba(255, 255, 255, 0.1) ;
+      border-bottom-color: rgba(255, 255, 255, 0.1);
+      box-shadow: 0 20px 30px rgba(0, 0, 0, 0.1);
+      margin: 25px;
+      overflow: hidden;
+    }
+      /*
+      &:before {
+        content: "";
+        display: block;
+        background: rgba(255, 255, 255, 0.01);
+        position: absolute;
+        filter: blur(10px);
+        transition: 400ms;
+        transform:skewX(45deg) translateX(cal(var(--width) + 50%))
+      }
+      &:hover {
+        transform: translateY(-20px);
+        &:before {
+          transform: skewX(45deg) translateX(calc(var(--width) * -1 - -50%));
+        }
+      }
+      & > * { opacity: 1; }
+      font-size: 28px;
+  }
+      */
+
+  .s-section1::before {
+    content: "";
+    top: 50%;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.6);
+    position: absolute;
+    backdrop-filter: blur(5px); 
+    z-index: -1;
+
+  }
+
+    .projects{
+      text-align:center;
+    }
+
+    .project-img {
+  border-radius: 2rem;
+  width: 90%;
+  height: 90%;
+  margin: 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.30);
+}
+
+.project-title, .btn-container{
+  text-align: center;
+}
+
+h2 {
+  align-items: center;
+
+}
+
+.inqury {
+  max-width: 700px;
+  margin: 4rem auto;
+  padding: 2.5rem 2rem;
+  text-align: center;
+
+  background : rgba(255, 255, 255, 0.85);
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8);
+}
+
+.inqury-text {
+  font-size: 1.5rem;
+  line-height: 1.7;
+  color: #333;
+  margin-bottom: 2rem;
+}
+
+.inqury-text i {
+  font-style: italic;
+  font-weight: 600;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.inqury-btn {
+  padding: 0.9rem 2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+
+  background: #526dff;
+  color: white;
+  transition: transform 0.2 ease, box-shadow 0.2 ease,;
+}
+
+.inqury-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+footer{
+  border-top: 2px solid black;
+  padding: 40px;
+  text-align: center;
+}
+/*
+   
+@media (max-width: 1024px) {
+
+}
+
+@media (min-width: 788px) {
+
+}
+
+@media (max-width: 700px) {
+  * {
+    box-sizing: border-box;
+    max-width: 100%;
+
+  }
+  header {
+    height: auto;
+    width: auto;
+    padding: 0.75rem 1rem;
+    flex-wrap: wrap;
+    position: sticky;
+    padding: 6px 12px;
+    gap: 4px;
+    top: 0;
+  }
+
+body {
+  padding-top: 0px;
+  }
+
+  button {
+    margin-left: auto;
+    margin-right: auto;
+    width: fit-content;
+  }
+
+  .left-section, .right-section {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: -100px;
+  }
+
+  
+  
+  .right-section img{
+    width: 20rem;
+    max-width: none;
+    height: auto;
+    margin-top: 50px;
+  }
+/* 
+  .right-section {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    order: 1;
+  }
+
+  .left-section {
+    width: 100%;
+    justify-content: center;
+    height: auto;
+    gap: -100px;
+    margin: 0px 0;
+    order: 3;
+  }
+
+  
+
+   .nav1 {
+    width: 100%;
+    justify-content: center;
+    margin-right: 2px 0;
+    order: 2;
+    margin-top: 0;
+    padding-top: 0;
+    
+  }
+
+  .img-1 { 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0 16px;
+    padding-top: 0;
+    margin-top: 0;
+    height: auto;
+    width: auto;
+}
+ 
+.img-1 img {
+  width: 100%;
+  max-width: 360px;
+  height: auto;
+}
+
+
+@media (max-width: 480px) {
+
+}
+
+button::after {
+     content: "";
+     position: absolute;
+     inset: 0;
+     background: linear-gradient(
+      120deg,
+      transparent 20%,
+      rgba(255, 255, 255, 0.4),
+      transparent 80%
+     );
+     transform: translateX(-120%);
+     transition: transform 0.6s ease;
+    }
+     */
+  
+
+
